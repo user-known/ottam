@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ottam Training Academy</title>
+<meta name="description" content="Coached running programs from first 5K to marathon, with timed sessions, a squad and a plan built around your pace.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><defs>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="12" y2="12" /> <line x1="4" x2="20" y1="6" y2="6" /> <line x1="4" x2="20" y1="18" y2="18" /></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol>
+<symbol id="i-footprints" viewBox="0 0 24 24"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" /> <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" /> <path d="M16 17h4" /> <path d="M4 13h4" /></symbol>
+<symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2" /> <line x1="12" x2="15" y1="14" y2="11" /> <circle cx="12" cy="14" r="8" /></symbol>
+<symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4" /> <path d="M3.34 19a10 10 0 1 1 17.32 0" /></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" /> <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" /> <path d="M4 22h16" /> <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" /> <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" /> <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" /></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /></symbol>
+<symbol id="i-calendar-days" viewBox="0 0 24 24"><path d="M8 2v4" /> <path d="M16 2v4" /> <rect width="18" height="18" x="3" y="4" rx="2" /> <path d="M3 10h18" /> <path d="M8 14h.01" /> <path d="M12 14h.01" /> <path d="M16 14h.01" /> <path d="M8 18h.01" /> <path d="M12 18h.01" /> <path d="M16 18h.01" /></symbol>
+<symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <polyline points="12 6 12 12 16 14" /></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+<symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2" /> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></symbol>
+<symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3" /> <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /> <circle cx="18" cy="5" r="3" /></symbol>
+<symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" /> <path d="m21.854 2.147-10.94 10.939" /></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" /> <line x1="4" x2="4" y1="22" y2="15" /></symbol>
+<symbol id="i-medal" viewBox="0 0 24 24"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15" /> <path d="M11 12 5.12 2.2" /> <path d="m13 12 5.88-9.8" /> <path d="M8 7h8" /> <circle cx="12" cy="17" r="5" /> <path d="M12 18v-2h-.5" /></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /> <circle cx="9" cy="9" r="2" /> <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" /></symbol>
+<symbol id="i-award" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></symbol>
+<symbol id="i-trending-up" viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /> <polyline points="16 7 22 7 22 13" /></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" /> <circle cx="12" cy="13" r="3" /></symbol>
+<symbol id="i-maximize-2" viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9" /> <polyline points="9 21 3 21 3 15" /> <line x1="21" x2="14" y1="3" y2="10" /> <line x1="3" x2="10" y1="21" y2="14" /></symbol>
+<symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M14.4 14.4 9.6 9.6" /> <path d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z" /> <path d="m21.5 21.5-1.4-1.4" /> <path d="M3.9 3.9 2.5 2.5" /> <path d="M6.404 12.768a2 2 0 1 1-2.829-2.829l1.768-1.767a2 2 0 1 1-2.828-2.829l2.828-2.828a2 2 0 1 1 2.829 2.828l1.767-1.768a2 2 0 1 1 2.829 2.829z" /></symbol>
+<symbol id="i-heart-pulse" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /> <path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" /></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="M12 5v14" /></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" /></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="nav">
+    <a class="nav-logo" href="#top" aria-label="Ottam home"><img src="assets/logo-full-reversed.svg" alt="Ottam" width="124" height="34"></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#top" id="navHome">Home</a>
+      <a href="#about">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#coaches">Coaches</a>
+      <a href="#membership">Membership</a>
+      <a href="#gallery" id="navGallery">Gallery</a>
+    </nav>
+    <button class="btn btn-white" type="button" data-join>Join the club</button>
+    <button class="menu-btn" type="button" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><svg class="ic i-open" aria-hidden="true"><use href="#i-menu"/></svg><svg class="ic i-close" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+    <a href="#top">Home <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    <a href="#about">About <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    <a href="#programs">Programs <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    <a href="#coaches">Coaches <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    <a href="#membership">Membership <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    <a href="#gallery">Gallery <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+  </nav>
+</header>
+
+<main id="main">
+<div id="view-home">
+
+  <!-- HERO -->
+  <section class="hero" id="top" aria-label="Introduction">
+    <div class="photo hero-bg"><img src="assets/img/hero.jpg" alt="Ottam athlete mid-stride on the track"><span class="photo-note">Photo slot: hero</span><span class="shade"></span></div>
+    <div class="wrap">
+      <div class="hero-intro">
+        <div class="avatars" aria-hidden="true"><i style="--c:#FF5A24"></i><i style="--c:#9CCBFF"></i><i style="--c:#D9F24F"></i></div>
+        <span>Run more. Improve faster. Belong to a squad that loves the miles.</span>
+      </div>
+      <h1 class="h1">Train better. Run faster. Go further.</h1>
+      <p class="hero-sub">Coached programs, timed sessions and a squad for runners who want more from every week.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-lime" href="#programs">Book a session <span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a>
+        <a class="btn btn-white" href="#about">Explore the club <span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="sec" id="about" aria-label="About Ottam">
+    <div class="wrap">
+      <p class="mission">We believe running is more than a workout. It's a place to train with purpose, build your pace, <span class="photo pill-img p1"></span> meet <span class="photo pill-img p2"></span> your squad, and make every <span class="photo pill-img p3"></span> kilometre count.</p>
+
+      <div class="bento3">
+        <div class="card card-dark">
+          <span class="cap">Our people</span>
+          <h3>Expert coaches, personal guidance and a better way to run.</h3>
+          <div class="people"><div class="avatars" aria-hidden="true"><i style="--c:#FF5A24"></i><i style="--c:#9CCBFF"></i><i style="--c:#D9F24F"></i></div><span>A growing team of running enthusiasts</span></div>
+          <div><a class="btn btn-line" href="#coaches">Our coaches</a></div>
+        </div>
+        <div class="card" style="color:#fff">
+          <div class="photo bg" style="--a:#4a6a8a;--b:#16222f"><img src="assets/img/card-about.jpg" alt="Squad warming up before a session"><span class="photo-note">Photo slot: card-about</span><span class="shade"></span></div>
+          <span class="cap">Sport &bull; Community &bull; Growth</span>
+          <div class="bubble"><div><b data-count="2400" data-suffix="+">2,400+</b><small>Runners trained</small></div></div>
+          <h3>Run more.<br>Connect more.</h3>
+        </div>
+        <div class="card card-soft">
+          <span class="cap">Our impact</span>
+          <div><div class="big-pct" data-count="92" data-suffix="%">92%</div><div class="meter" id="meter" aria-hidden="true"></div><div class="scale"><span>0%</span><span>100%</span></div></div>
+          <div class="card-foot"><span>Members who would recommend Ottam to a friend</span><a class="round on" href="#membership" aria-label="See membership"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div>
+        </div>
+      </div>
+
+      <div class="impact">
+        <h3>Our impact in numbers</h3>
+        <div class="nums">
+          <div class="num"><b data-count="2400" data-suffix="+">2,400+</b><span>Students trained</span></div>
+          <div class="num"><b data-count="320" data-suffix="+">320+</b><span>Podium finishes</span></div>
+          <div class="num"><b data-count="5100" data-suffix="+">5,100+</b><span>Personal bests</span></div>
+          <div class="num"><b data-count="8" data-suffix=" yrs">8 yrs</b><span>Coaching runners</span></div>
+        </div>
+        <p class="fine">Sample figures. Replace with the academy's real numbers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS (lime carousel) -->
+  <section class="sec services" id="programs" aria-label="Programs">
+    <div class="wrap svc-grid">
+      <div class="svc-left">
+        <div class="svc-top"><span class="tag">Programs</span><h2 class="h2">Made for every part of your run.</h2></div>
+        <div class="arrows arrows-wrap" data-for="svcTrack"><button class="round" type="button" data-dir="-1" aria-label="Previous"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg></button><button class="round" type="button" data-dir="1" aria-label="Next"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button></div>
+      </div>
+      <div>
+        <p class="svc-note">Pick your level, book a batch and train with a coach who tracks every split. Everything you need to run your best race.</p>
+        <div class="track" id="svcTrack" tabindex="0" aria-label="Programs carousel">
+          <article class="svc-card"><div class="photo" style="--a:#6b7a4a;--b:#1d2412"><img src="assets/img/program-foundation.jpg" alt="Foundation program session"><span class="photo-note">Photo slot: program-foundation</span><span class="shade"></span></div><div class="glass"><h4>Foundation</h4><p>Walk-run to your first 5K. 3 sessions a week for 8 weeks.</p></div></article>
+          <article class="svc-card"><div class="photo" style="--a:#4a6a8a;--b:#14202e"><img src="assets/img/program-performance.jpg" alt="Performance program session"><span class="photo-note">Photo slot: program-performance</span><span class="shade"></span></div><div class="glass"><h4>Performance</h4><p>Intervals, tempo and hills for a faster 5K or 10K. 4 sessions a week.</p></div></article>
+          <article class="svc-card"><div class="photo" style="--a:#8a5a3a;--b:#2a160c"><img src="assets/img/program-endurance.jpg" alt="Endurance program long run"><span class="photo-note">Photo slot: program-endurance</span><span class="shade"></span></div><div class="glass"><h4>Endurance</h4><p>Half and full marathon prep with long runs and a proper taper.</p></div></article>
+          <article class="svc-card"><div class="photo" style="--a:#5a4a8a;--b:#1a142e"><img src="assets/img/program-strength.jpg" alt="Strength session for runners"><span class="photo-note">Photo slot: program-strength</span><span class="shade"></span></div><div class="glass"><h4>Strength</h4><p>Gym and mobility work that keeps runners injury free.</p></div></article>
+          <article class="svc-card"><div class="photo" style="--a:#3a7a7a;--b:#0f2626"><img src="assets/img/program-race.jpg" alt="Race day with the squad"><span class="photo-note">Photo slot: program-race</span><span class="shade"></span></div><div class="glass"><h4>Race days</h4><p>Group entries, pacing plans and a squad at every start line.</p></div></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO JOIN -->
+  <section class="sec" id="join" aria-label="How to join">
+    <div class="wrap join">
+      <div>
+        <span class="tag">How to join</span>
+        <h2 class="h2">From first session to your best race.</h2>
+        <div class="steps" id="steps">
+          <div class="step open"><button type="button" aria-expanded="true"><span>01</span><b>Choose your program</b></button><p><span>Foundation, Performance or Endurance. Not sure? Use the race predictor and we will match you.</span></p></div>
+          <div class="step"><button type="button" aria-expanded="false"><span>02</span><b>Book your session</b></button><p><span>Pick a morning, evening or weekend batch and reserve your first session.</span></p></div>
+          <div class="step"><button type="button" aria-expanded="false"><span>03</span><b>Arrive and get ready</b></button><p><span>Meet your coach, do a short timed baseline run and set your first target.</span></p></div>
+          <div class="step"><button type="button" aria-expanded="false"><span>04</span><b>Run and improve</b></button><p><span>Train with the squad every week and watch your splits drop.</span></p></div>
+        </div>
+      </div>
+      <div class="photo join-img"><img src="assets/img/join.jpg" alt="Runner finishing a fast interval"><span class="photo-note">Photo slot: join</span></div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="sec" id="why" aria-label="Why Ottam" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><span class="tag">Why us</span><h2 class="h2">More than a workout.<br>A better experience.</h2></div>
+      <div class="why">
+        <div class="why-img" id="whyImg">
+          <div class="photo" style="--a:#4a6a8a;--b:#16222f"><img src="assets/img/why-1.jpg" alt="Coach timing an interval"><span class="photo-note">Photo slot: why-1</span></div>
+          <div class="photo" style="--a:#6b7a4a;--b:#1d2412" hidden><img src="assets/img/why-2.jpg" alt="Squad on a long run"><span class="photo-note">Photo slot: why-2</span></div>
+          <div class="photo" style="--a:#8a5a3a;--b:#2a160c" hidden><img src="assets/img/why-3.jpg" alt="Trainee celebrating a personal best"><span class="photo-note">Photo slot: why-3</span></div>
+          <div class="dots" id="whyDots"><button type="button" aria-label="Photo 1" aria-current="true"></button><button type="button" aria-label="Photo 2"></button><button type="button" aria-label="Photo 3"></button></div>
+        </div>
+        <div class="why-col">
+          <div class="card card-dark"><span class="ic-badge"><svg class="ic" aria-hidden="true"><use href="#i-trophy"/></svg></span><div class="stat" style="color:#fff">12+</div><small style="color:#b8b8b2">Race-day squads every year</small></div>
+          <div class="card card-lime"><div class="avatars" aria-hidden="true"><i style="--c:#FF5A24"></i><i style="--c:#1E1E1E"></i><i style="--c:#9CCBFF"></i></div><div class="stat">340+</div><small>Active runners</small></div>
+        </div>
+      </div>
+      <div class="why-row">
+        <div class="card"><div class="photo bg" style="--a:#5a4a8a;--b:#1a142e"><img src="assets/img/why-social.jpg" alt="Runners chatting after a session"><span class="photo-note">Photo slot: why-social</span><span class="shade"></span></div><h3>Social run</h3><p>Meet. Run. Connect.</p></div>
+        <div class="card c-wide"><div class="photo bg" style="--a:#3a7a7a;--b:#0f2626"><img src="assets/img/why-coaching.jpg" alt="Coach giving feedback to a runner"><span class="photo-note">Photo slot: why-coaching</span><span class="shade"></span></div><h3>Expert coaching</h3><p>Learn. Improve. Perform.</p></div>
+      </div>
+      <p class="fine" style="text-align:center">Sample figures. Replace with the academy's real numbers.</p>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="sec" id="stories" aria-label="Trainee stories" style="padding-top:0">
+    <div class="wrap">
+      <blockquote class="quote" id="quote" style="margin-left:auto;margin-right:auto">&ldquo;[Trainee testimonial. Replace with a real quote about training at Ottam, two or three lines long.]&rdquo;</blockquote>
+      <div class="people-tabs" role="tablist" aria-label="Trainee stories">
+        <button class="pt" type="button" role="tab" aria-selected="false" style="--c:#9CCBFF"><i></i><b>[Trainee name]</b><small>[Program]</small></button>
+        <button class="pt" type="button" role="tab" aria-selected="true" style="--c:#FF5A24"><i></i><b>[Trainee name]</b><small>[Program]</small></button>
+        <button class="pt" type="button" role="tab" aria-selected="false" style="--c:#D9F24F"><i></i><b>[Trainee name]</b><small>[Program]</small></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- COACHES -->
+  <section class="sec" id="coaches" aria-label="Coaches" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><span class="tag">Our coaches</span><h2 class="h2">Train with the best.</h2></div>
+      <div class="track coaches-track" id="coachTrack" tabindex="0" aria-label="Coaches carousel">
+        <article class="coach"><div class="photo" style="--a:#4a6a8a;--b:#16222f"><img src="assets/img/coach-1.jpg" alt="[Coach name]"><span class="photo-note">Photo slot: coach-1</span><span class="shade"></span></div><div class="glass"><h4>[Coach name]</h4><p>[Role]</p></div></article>
+        <article class="coach"><div class="photo" style="--a:#6b7a4a;--b:#1d2412"><img src="assets/img/coach-2.jpg" alt="[Coach name]"><span class="photo-note">Photo slot: coach-2</span><span class="shade"></span></div><div class="glass"><h4>[Coach name]</h4><p>[Role]</p></div></article>
+        <article class="coach"><div class="photo" style="--a:#8a5a3a;--b:#2a160c"><img src="assets/img/coach-3.jpg" alt="[Coach name]"><span class="photo-note">Photo slot: coach-3</span><span class="shade"></span></div><div class="glass"><h4>[Coach name]</h4><p>[Role]</p></div></article>
+        <article class="coach"><div class="photo" style="--a:#5a4a8a;--b:#1a142e"><img src="assets/img/coach-4.jpg" alt="[Coach name]"><span class="photo-note">Photo slot: coach-4</span><span class="shade"></span></div><div class="glass"><h4>[Coach name]</h4><p>[Role]</p></div></article>
+        <article class="coach"><div class="photo" style="--a:#3a7a7a;--b:#0f2626"><img src="assets/img/coach-5.jpg" alt="[Coach name]"><span class="photo-note">Photo slot: coach-5</span><span class="shade"></span></div><div class="glass"><h4>[Coach name]</h4><p>[Role]</p></div></article>
+      </div>
+      <div class="arrows center" data-for="coachTrack"><button class="round" type="button" data-dir="-1" aria-label="Previous coach"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg></button><button class="round on" type="button" data-dir="1" aria-label="Next coach"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button></div>
+    </div>
+  </section>
+
+  <!-- MEMBERSHIP -->
+  <section class="sec" id="membership" aria-label="Membership" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><span class="tag">Membership</span><h2 class="h2">Find the right plan for<br>your running journey.</h2></div>
+      <div class="plans">
+        <article class="plan">
+          <div class="plan-top"><span class="tag">Starter</span><span class="tag">Monthly</span></div>
+          <div><h3>Foundation</h3></div>
+          <p class="for">For first-time and returning runners.</p>
+          <div class="price"><b>&#8377;1,500</b><span>/ month</span></div>
+          <h4>What's included</h4>
+          <ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> 3 coached sessions a week</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Walk-run to 5K progression</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Form and strength basics</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Squad group chat</li></ul>
+          <div class="plan-foot"><span>A simple way to start running.</span><button class="dotbtn" type="button" data-join="foundation" aria-label="Join Foundation"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button></div>
+        </article>
+        <article class="plan">
+          <div class="plan-top"><span class="tag hot">Most popular</span><span class="tag">Monthly</span></div>
+          <div><h3>Performance</h3></div>
+          <p class="for">For runners chasing a faster 5K or 10K.</p>
+          <div class="price"><b>&#8377;2,500</b><span>/ month</span></div>
+          <h4>What's included</h4>
+          <ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> 4 coached sessions a week</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Track intervals, tempo and hills</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Split-by-split feedback</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Race-day pacing plan</li></ul>
+          <div class="plan-foot"><span>Train hard. Get faster.</span><button class="dotbtn" type="button" data-join="performance" aria-label="Join Performance"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button></div>
+        </article>
+        <article class="plan">
+          <div class="plan-top"><span class="tag">Premium</span><span class="tag">Monthly</span></div>
+          <div><h3>Endurance</h3></div>
+          <p class="for">For half and full marathon runners.</p>
+          <div class="price"><b>&#8377;3,500</b><span>/ month</span></div>
+          <h4>What's included</h4>
+          <ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> 5 coached sessions a week</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Progressive long runs</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Fuelling and taper plan</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Personal check-ins with your coach</li></ul>
+          <div class="plan-foot"><span>Built for the long distance.</span><button class="dotbtn" type="button" data-join="endurance" aria-label="Join Endurance"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button></div>
+        </article>
+      </div>
+      <p class="fine" style="text-align:center">Sample pricing. Replace the amounts and inclusions with the academy's real fees.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq" aria-label="Questions" style="padding-top:0">
+    <div class="wrap faq">
+      <div>
+        <span class="tag">FAQ</span>
+        <h2 class="h2">Got questions? We've got you covered.</h2>
+        <div class="faq-img"><div class="photo" style="--a:#3b4a63;--b:#14171d"><img src="assets/img/faq.jpg" alt="Squad finishing a session together"><span class="photo-note">Photo slot: faq</span><span class="shade"></span></div><div><b>More than a workout. A community.</b><small>Run. Connect. Belong.</small></div></div>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="qa open"><button type="button" aria-expanded="true"><span>How do I join a batch?</span><span class="pm"><svg class="ic i-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic i-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button><div class="a"><div><p>Choose a program, pick a batch and send your enquiry. A coach will call to confirm your level and your first session.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false"><span>Do I need running experience?</span><span class="pm"><svg class="ic i-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic i-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button><div class="a"><div><p>No. Foundation is built for first-time runners and starts with run-walk intervals.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false"><span>What should I bring to a session?</span><span class="pm"><svg class="ic i-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic i-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button><div class="a"><div><p>Running shoes, a water bottle and comfortable kit. [Add anything else your academy requires.]</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false"><span>How is my progress tracked?</span><span class="pm"><svg class="ic i-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic i-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button><div class="a"><div><p>Your coach times a baseline run in week one and reviews your splits through the program.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false"><span>Are there group races and events?</span><span class="pm"><svg class="ic i-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic i-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button><div class="a"><div><p>Yes. The squad enters selected races through the year. [Add your event calendar.]</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false"><span>What is the cancellation policy?</span><span class="pm"><svg class="ic i-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="ic i-minus" aria-hidden="true"><use href="#i-minus"/></svg></span></button><div class="a"><div><p>[Add your cancellation and refund policy here.]</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact" aria-label="Join Ottam">
+    <div class="photo"><img src="assets/img/cta.jpg" alt="Squad at sunrise on the track"><span class="photo-note">Photo slot: cta</span><span class="shade" style="background:linear-gradient(90deg,rgba(10,10,10,.7),rgba(10,10,10,.15))"></span></div>
+    <div class="wrap">
+      <div>
+        <h2 class="h2">Train smarter. Run stronger. Win more.</h2>
+        <p>Run with purpose, improve with your squad and become part of a community that loves the miles as much as you do.</p>
+        <div class="hero-ctas">
+          <button class="btn btn-lime" type="button" data-join>Join the squad <span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></button>
+          <a class="btn btn-white" href="#programs">Book a session <span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a>
+        </div>
+      </div>
+      <div class="cta-card">
+        <div class="photo" style="--a:#6b7a4a;--b:#1d2412"><img src="assets/img/cta-card.jpg" alt="Runners smiling after a session"><span class="photo-note">Photo slot: cta-card</span></div>
+        <p>Run together. Connect beyond the track. Build your community.</p>
+        <button class="btn btn-lime" type="button" data-join>Join the club</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- GALLERY -->
+<div id="view-gallery" hidden>
+  <section class="g-hero" aria-label="Gallery">
+    <div class="wrap">
+      <span class="tag">Gallery</span>
+      <h1 class="h1">Proof of work.</h1>
+      <p>Podiums, personal bests and early mornings from our trainees.</p>
+    </div>
+  </section>
+  <div class="g-bar">
+    <div class="wrap">
+      <div class="pills" role="group" aria-label="Filter photos" id="gFilter">
+        <button class="pillbtn" type="button" data-f="all" aria-pressed="true">All</button>
+        <button class="pillbtn" type="button" data-f="podium" aria-pressed="false">Podiums</button>
+        <button class="pillbtn" type="button" data-f="race" aria-pressed="false">Race day</button>
+        <button class="pillbtn" type="button" data-f="training" aria-pressed="false">Training</button>
+        <button class="pillbtn" type="button" data-f="community" aria-pressed="false">Community</button>
+      </div>
+      <span class="g-count" id="gCount" aria-live="polite">12 photos</span>
+    </div>
+  </div>
+  <section aria-label="Photos"><div class="wrap"><div class="masonry" id="masonry">
+        <button class="g-item r1" type="button" data-cat="podium" data-title="[Trainee name], [Event]" aria-label="Open photo 01: Podium"><span class="photo" style="--a:#8a5a3a;--b:#2a160c"><img src="assets/img/g01.jpg" alt=""><span class="photo-note">Photo slot: g01</span></span><span class="g-cap"><small>Podium</small><b>[Trainee name], [Event]</b></span></button>
+        <button class="g-item r3" type="button" data-cat="race" data-title="[Trainee name], [Event]" aria-label="Open photo 02: Race day"><span class="photo" style="--a:#4a6a8a;--b:#16222f"><img src="assets/img/g02.jpg" alt=""><span class="photo-note">Photo slot: g02</span></span><span class="g-cap"><small>Race day</small><b>[Trainee name], [Event]</b></span></button>
+        <button class="g-item r2" type="button" data-cat="training" data-title="[Trainee name], [Event]" aria-label="Open photo 03: Training"><span class="photo" style="--a:#6b7a4a;--b:#1d2412"><img src="assets/img/g03.jpg" alt=""><span class="photo-note">Photo slot: g03</span></span><span class="g-cap"><small>Training</small><b>[Trainee name], [Event]</b></span></button>
+        <button class="g-item r4" type="button" data-cat="community" data-title="[Trainee name], [Event]" aria-label="Open photo 04: Community"><span class="photo" style="--a:#5a4a8a;--b:#1a142e"><img src="assets/img/g04.jpg" alt=""><span class="photo-note">Photo slot: g04</span></span><span class="g-cap"><small>Community</small><b>[Trainee name], [Event]</b></span></button>
+        <button class="g-item r3" type="button" data-cat="race" data-title="[Trainee name], [Event]" aria-label="Open photo 05: Race day"><span class="photo" style="--a:#8a5a3a;--b:#2a160c"><img src="assets/img/g05.jpg" alt=""><span class="photo-note">Photo slot: g05</span></span><span class="g-cap"><small>Race day</small><b>[Trainee name], [Event]</b></span></button>
+        <button class="g-item r1" type="button" data-cat="podium" data-title="[Trainee name], [Event]" aria-label="Open photo 06: Podium"><span class="photo" style="--a:#4a6a8a;--b:#16222f"><img src="assets/img/g06.jpg" alt=""><span class="photo-note">Photo slot: g06</span></span><span class="g-cap"><small>Podium</small><b>[Trainee name], [Event]</b></span></button>
+        <button class="g-item r2" type="button" data-cat="training" data-title="[Trainee name], [Event]" aria-label="Open photo 07: Training"><span class="photo" style="--a:#6b7a4a;--b:#1d2412"><img src="assets/img/g07.jpg" alt=""><span class="photo-note">Photo slot: g07</span></span><span class="g-cap"><small>Training</small><b>[Trainee name], [Event]</b></span></button>
+        <button class="g-item r4" type="button" data-cat="community" data-title="[Trainee name], [Event]" aria-label="Open photo 08: Community"><span class="photo" style="--a:#5a4a8a;--b:#1a142e"><img src="assets/img/g08.jpg" alt=""><span class="photo-note">Photo slot: g08</span></span><span class="g-cap"><small>Community</small><b>[Trainee name], [Event]</b></span></button>
+        <button class="g-item r1" type="button" data-cat="podium" data-title="[Trainee name], [Event]" aria-label="Open photo 09: Podium"><span class="photo" style="--a:#8a5a3a;--b:#2a160c"><img src="assets/img/g09.jpg" alt=""><span class="photo-note">Photo slot: g09</span></span><span class="g-cap"><small>Podium</small><b>[Trainee name], [Event]</b></span></button>
+        <button class="g-item r3" type="button" data-cat="race" data-title="[Trainee name], [Event]" aria-label="Open photo 10: Race day"><span class="photo" style="--a:#4a6a8a;--b:#16222f"><img src="assets/img/g10.jpg" alt=""><span class="photo-note">Photo slot: g10</span></span><span class="g-cap"><small>Race day</small><b>[Trainee name], [Event]</b></span></button>
+        <button class="g-item r2" type="button" data-cat="training" data-title="[Trainee name], [Event]" aria-label="Open photo 11: Training"><span class="photo" style="--a:#6b7a4a;--b:#1d2412"><img src="assets/img/g11.jpg" alt=""><span class="photo-note">Photo slot: g11</span></span><span class="g-cap"><small>Training</small><b>[Trainee name], [Event]</b></span></button>
+        <button class="g-item r4" type="button" data-cat="community" data-title="[Trainee name], [Event]" aria-label="Open photo 12: Community"><span class="photo" style="--a:#5a4a8a;--b:#1a142e"><img src="assets/img/g12.jpg" alt=""><span class="photo-note">Photo slot: g12</span></span><span class="g-cap"><small>Community</small><b>[Trainee name], [Event]</b></span></button>
+  </div></div></section>
+  <section class="sec g-cta" aria-label="Join"><div class="wrap"><h2 class="h2">Be in the next one.</h2><button class="btn btn-dark" type="button" data-join>Join the club <span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></button></div></section>
+</div>
+
+<!-- ATHLETE DETAILS -->
+<div id="view-athlete" hidden>
+  <section class="g-hero" aria-label="Athlete details">
+    <div class="wrap">
+      <span class="tag">Athlete agreement</span>
+      <h1 class="h1">Your athlete details.</h1>
+      <p>Fill in the form below. When you submit, the signed-ready agreement is saved as a PDF for you and the coach.</p>
+    </div>
+  </section>
+  <section class="a-sec" aria-label="Athlete training agreement">
+    <div class="wrap a-grid">
+      <form class="aform" id="aForm" novalidate>
+        <div class="acard acard-top">
+          <div class="fld"><label for="aNo">Agreement no.</label><input id="aNo" name="aNo" type="text" readonly></div>
+          <div class="fld"><label for="aDate">Date of agreement</label><input id="aDate" name="aDate" type="date"><p class="err" id="aDateErr" role="alert"></p></div>
+        </div>
+
+        <section class="acard">
+      <div class="acard-h"><span class="anum">01</span><h2>Parties and contact details</h2></div>
+      
+      <div class="coachbox"><span class="tag">The coach</span>
+        <dl><div><dt>Coach name</dt><dd>Pradeep Senthil Kumar</dd></div><div><dt>Program</dt><dd>OTTAM</dd></div><div><dt>Contact no.</dt><dd>+91 84890 06762</dd></div><div><dt>Email</dt><dd>teampradeepsk@gmail.com</dd></div><div><dt>Address</dt><dd>Coimbatore, India</dd></div></dl></div>
+      <h3 class="sub-h">The athlete</h3>
+      <div class="grid2"><div class="fld "><label for="aName">Full name</label><input id="aName" name="aName" type="text" autocomplete="name"><p class="err" id="aNameErr" role="alert"></p></div><div class="fld "><label for="aDob">Date of birth</label><input id="aDob" name="aDob" type="date" autocomplete="bday"><p class="err" id="aDobErr" role="alert"></p></div><div class="fld "><label for="aPhone">Contact no.</label><input id="aPhone" name="aPhone" type="tel" autocomplete="tel"><p class="err" id="aPhoneErr" role="alert"></p></div><div class="fld "><label for="aEmail">Email</label><input id="aEmail" name="aEmail" type="email" autocomplete="email"><p class="err" id="aEmailErr" role="alert"></p></div><div class="fld "><label for="aSport">Sport / event</label><input id="aSport" name="aSport" type="text"><p class="err" id="aSportErr" role="alert"></p></div></div>
+      <div class="fld "><label for="aAddr">Address</label><input id="aAddr" name="aAddr" type="text" autocomplete="street-address"><p class="err" id="aAddrErr" role="alert"></p></div>
+      <h3 class="sub-h">Emergency contact</h3>
+      <div class="grid2"><div class="fld "><label for="eName2">Name</label><input id="eName2" name="eName2" type="text"><p class="err" id="eName2Err" role="alert"></p></div><div class="fld "><label for="eRel">Relationship</label><input id="eRel" name="eRel" type="text"><p class="err" id="eRelErr" role="alert"></p></div><div class="fld "><label for="ePhone2">Contact no.</label><input id="ePhone2" name="ePhone2" type="tel"><p class="err" id="ePhone2Err" role="alert"></p></div><div class="fld "><label for="eAlt">Alternate no.</label><input id="eAlt" name="eAlt" type="tel"><p class="err" id="eAltErr" role="alert"></p></div></div>
+      <div id="guardianBox" hidden>
+        <h3 class="sub-h">Parent or guardian <small>required as the athlete is under 18</small></h3>
+        <div class="grid2"><div class="fld "><label for="gName">Name</label><input id="gName" name="gName" type="text"><p class="err" id="gNameErr" role="alert"></p></div><div class="fld "><label for="gRel">Relationship</label><input id="gRel" name="gRel" type="text"><p class="err" id="gRelErr" role="alert"></p></div><div class="fld "><label for="gPhone">Contact no.</label><input id="gPhone" name="gPhone" type="tel"><p class="err" id="gPhoneErr" role="alert"></p></div><div class="fld "><label for="gEmail">Email</label><input id="gEmail" name="gEmail" type="email"><p class="err" id="gEmailErr" role="alert"></p></div></div>
+        <p class="note">For an athlete under 18, the parent or legal guardian is the contracting party responsible for consent and payments. The minor signs only to acknowledge participation.</p>
+      </div>
+        
+    </section>
+    
+
+        <section class="acard">
+      <div class="acard-h"><span class="anum">02</span><h2>Contract period and commitment</h2></div>
+      
+      <div class="grid2"><div class="fld "><label for="aStart">Start date</label><input id="aStart" name="aStart" type="date"><p class="err" id="aStartErr" role="alert"></p></div><div class="fld"><label for="aEnd">End date (12 months)</label><input id="aEnd" name="aEnd" type="date" readonly></div></div>
+      <p class="note">The dates must cover one full year. Performance improvements, selection, medals and earnings are not guaranteed. Extension is by mutual consent through a new written agreement and is never automatic.</p>
+        
+    </section>
+    
+
+        <section class="acard">
+      <div class="acard-h"><span class="anum">03</span><h2>Services and monthly fees</h2></div>
+      
+      <p class="note">Select the services you want. The monthly fee is the total of the selected services.</p>
+      <div class="svc-list" id="svcList">
+        <div class="svc-row" data-svc="online" data-fee="3899">
+          <label class="opt"><input type="checkbox" name="svc" value="online"><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span class="svc-t"><b>Online Training</b><small>Weight training, personalised training built around the athlete's individual body conditioning, and recovery suggestions.</small></span></label>
+          <span class="svc-fee">&#8377;3,899</span>
+          <div class="svc-freq"><label class="vh" for="fr-online">Frequency for Online Training</label><select id="fr-online" name="freq-online"><option>Monthly</option><option>Weekly</option><option>One-time</option></select></div>
+        </div>
+        <div class="svc-row" data-svc="fascia" data-fee="999">
+          <label class="opt"><input type="checkbox" name="svc" value="fascia"><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span class="svc-t"><b>Fascia Training</b></span></label>
+          <span class="svc-fee">&#8377;999</span>
+          <div class="svc-freq"><label class="vh" for="fr-fascia">Frequency for Fascia Training</label><select id="fr-fascia" name="freq-fascia"><option>Monthly</option><option>Weekly</option><option>One-time</option></select></div>
+        </div>
+        <div class="svc-row" data-svc="nutrition" data-fee="1999">
+          <label class="opt"><input type="checkbox" name="svc" value="nutrition"><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span class="svc-t"><b>Nutrition</b></span></label>
+          <span class="svc-fee">&#8377;1,999</span>
+          <div class="svc-freq"><label class="vh" for="fr-nutrition">Frequency for Nutrition</label><select id="fr-nutrition" name="freq-nutrition"><option>Monthly</option><option>Weekly</option><option>One-time</option></select></div>
+        </div>
+        <div class="svc-row" data-svc="psych" data-fee="999">
+          <label class="opt"><input type="checkbox" name="svc" value="psych"><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span class="svc-t"><b>Sports Psychology</b></span></label>
+          <span class="svc-fee">&#8377;999</span>
+          <div class="svc-freq"><label class="vh" for="fr-psych">Frequency for Sports Psychology</label><select id="fr-psych" name="freq-psych"><option>Monthly</option><option>Weekly</option><option>One-time</option></select></div>
+        </div>
+        <div class="svc-row" data-svc="consult" data-fee="599">
+          <label class="opt"><input type="checkbox" name="svc" value="consult"><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span class="svc-t"><b>Consultation Only</b><small>One consultation covering all of the above areas, without an ongoing program.</small></span></label>
+          <span class="svc-fee">&#8377;599</span>
+          <div class="svc-freq"><label class="vh" for="fr-consult">Frequency for Consultation Only</label><select id="fr-consult" name="freq-consult"><option>Monthly</option><option>Weekly</option><option>One-time</option></select></div>
+        </div>
+        
+      </div>
+      <p class="err" id="svcErr" role="alert"></p>
+      <div class="grid3">
+        <div class="fld"><label for="aDue">Due day each month</label><select id="aDue" name="aDue"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option></select></div>
+        <div class="fld"><label for="aPay">Payment method</label><select id="aPay" name="aPay"><option>UPI</option><option>Bank transfer</option><option>Cash</option></select></div>
+        <div class="fld "><label for="aPayDet">UPI / bank details</label><input id="aPayDet" name="aPayDet" type="text"><p class="err" id="aPayDetErr" role="alert"></p></div>
+      </div>
+      <p class="note">First monthly fee is due on the start date. If a fee is more than 15 days overdue, the coach may pause sessions after written notice. No late fee or interest. Competition entry, travel, accommodation, gym access, equipment and medical costs are separate unless included in writing.</p>
+        
+    </section>
+    
+
+        <section class="acard">
+      <div class="acard-h"><span class="anum">04</span><h2>No share of sports earnings</h2></div>
+      <div class="promise"><span class="tag">Zero-commission promise</span><p>The coach will not take, demand or claim any percentage, commission or share of your prize money, cash awards, bonuses, scholarships, stipends, sponsorships, endorsements or any other earnings through sport, during or after this agreement. All such earnings belong to you.</p></div>
+    </section>
+    
+
+        <section class="acard">
+      <div class="acard-h"><span class="anum">05</span><h2>Training program</h2></div>
+      
+      <fieldset class="fs"><legend>Training mode</legend><div class="opts"><label class="opt"><input type="radio" name="mode" value="In person"><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>In person</span></label><label class="opt"><input type="radio" name="mode" value="Online"><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>Online</span></label><label class="opt"><input type="radio" name="mode" value="Hybrid"><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>Hybrid</span></label></div><p class="err" id="modeErr" role="alert"></p></fieldset>
+      <div class="grid2"><div class="fld "><label for="aLoc">Training location</label><input id="aLoc" name="aLoc" type="text"><p class="err" id="aLocErr" role="alert"></p></div><div class="fld"><label for="aRev">Progress reviews</label><select id="aRev" name="aRev"><option>Monthly</option><option>Every 2 months</option><option>Quarterly</option></select></div></div>
+      <fieldset class="fs"><legend>Competition planning</legend><div class="opts"><label class="opt"><input type="radio" name="comp" value="The Athlete provides the competition schedule."><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>The athlete provides the competition schedule.</span></label><label class="opt"><input type="radio" name="comp" value="The Coach prepares the schedule in consultation with the Athlete."><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>The coach prepares the schedule in consultation with the athlete.</span></label><label class="opt"><input type="radio" name="comp" value="The Athlete and Coach prepare it together."><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>The athlete and coach prepare it together.</span></label></div><p class="err" id="compErr" role="alert"></p></fieldset>
+      <p class="note">Planning does not guarantee entry, qualification or selection. Fascia training, nutrition guidance and sports psychology support are coaching services and do not replace medical, dietetic or mental health treatment.</p>
+        
+    </section>
+    
+
+        <section class="acard">
+      <div class="acard-h"><span class="anum">07</span><h2>Health and safety</h2></div>
+      
+      <p class="note">Tell the coach in writing about any medical condition, past or current injury, allergy or medication that may affect training, and update the coach if anything changes. The coach may ask for a medical fitness certificate.</p>
+      <div class="fld"><label for="aCond">Known conditions / injuries</label><textarea id="aCond" name="aCond" rows="3" placeholder="Write None if not applicable"></textarea></div>
+      <div class="fld"><label for="aMeds">Medications / allergies</label><textarea id="aMeds" name="aMeds" rows="3" placeholder="Write None if not applicable"></textarea></div>
+        
+    </section>
+    
+
+        <section class="acard">
+      <div class="acard-h"><span class="anum">09</span><h2>Media consent and privacy</h2></div>
+      
+      <p class="note">Personal and health information is kept confidential and used only for coaching, safety and payment purposes. For a minor, the parent or guardian decides.</p>
+      <fieldset class="fs"><legend>Photos and videos</legend><div class="opts"><label class="opt"><input type="radio" name="media" value="I agree that photos and videos of my training and results may be shared on OTTAM's social media and promotional material."><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>I agree that photos and videos of my training and results may be shared on OTTAM's social media and promotional material.</span></label><label class="opt"><input type="radio" name="media" value="I agree to sharing only with my approval of each post."><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>I agree to sharing only with my approval of each post.</span></label><label class="opt"><input type="radio" name="media" value="I do not agree to my photos or videos being shared."><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>I do not agree to my photos or videos being shared.</span></label></div><p class="err" id="mediaErr" role="alert"></p></fieldset>
+        
+    </section>
+    
+
+        <section class="acard">
+      <div class="acard-h"><span class="anum">11</span><h2>General terms</h2></div>
+      
+      <div class="grid2"><div class="fld "><label for="aJur">Jurisdiction (city)</label><input id="aJur" name="aJur" type="text" value="Coimbatore"><p class="err" id="aJurErr" role="alert"></p></div><div class="fld"><label for="aCop">Copies</label><input id="aCop" type="text" value="Two originals" readonly></div></div>
+      <p class="note">Indian law applies. Changes must be agreed in writing by both parties. Each party receives a signed copy.</p>
+        
+    </section>
+    
+
+        <section class="acard">
+      <div class="acard-h"><span class="anum">12</span><h2>Declarations and signatures</h2></div>
+      
+      <label class="opt decl"><input type="checkbox" id="aDecl" name="aDecl"><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>I have read and understood this agreement, including the one-year term, monthly fee, services, health disclosure, media consent and the INR 999 early exit fee, and I agree voluntarily. For a minor, the parent or guardian signs as the contracting party.</span></label>
+      <p class="err" id="aDeclErr" role="alert"></p>
+      <details class="terms"><summary>Read the full terms (clauses 6, 8, 10)</summary>
+        <p><b>Sessions.</b> At least 24 hours' notice to cancel or move a session; sessions missed without notice may not be rescheduled. If the coach cancels, the session is rescheduled or adjusted in the monthly plan.</p>
+        <p><b>Clean sport.</b> Both parties commit to clean sport and the anti-doping rules of NADA India, World Athletics and any other governing body that applies. The coach will never supply, recommend or encourage any prohibited substance or method.</p>
+        <p><b>Early exit.</b> If the athlete leaves before completing one year, a one-time exit fee of INR 999 is payable within 7 days of the exit date. No exit fee applies where the coach ends the program, the coach materially fails to provide the agreed services, the parties agree to waive it, or the athlete must stop for a documented medical reason. Unused prepaid fees are refunded proportionately within 14 days.</p>
+      </details>
+      <div class="grid2 sign">
+        <div class="fld"><label>Coach signature</label><div class="sigfix">Pradeep Senthil Kumar</div></div>
+        <div class="fld"><label>Initials (athlete / guardian)</label><input id="aInit" name="aInit" type="text" maxlength="5" autocomplete="off"><p class="err" id="aInitErr" role="alert"></p></div>
+        <div class="fld "><label for="aSign">Athlete signature (type your full name)</label><input id="aSign" name="aSign" type="text"><p class="err" id="aSignErr" role="alert"></p></div>
+        <div class="fld"><label for="aSignDate">Date</label><input id="aSignDate" name="aSignDate" type="date"><p class="err" id="aSignDateErr" role="alert"></p></div>
+        <div id="gSignBox" class="gsign" hidden><div class="fld "><label for="gSign">Parent / guardian signature (type full name)</label><input id="gSign" name="gSign" type="text"><p class="err" id="gSignErr" role="alert"></p></div></div>
+        <div class="fld "><label for="aPlace">Place of signing (city)</label><input id="aPlace" name="aPlace" type="text"><p class="err" id="aPlaceErr" role="alert"></p></div>
+      </div>
+        
+    </section>
+    
+
+        <div class="a-submit">
+          <button class="btn btn-lime" type="submit" id="aSubmit">Submit and save PDF <span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></button>
+          <p class="note" id="aSubNote">Your details stay in this browser and go into the PDF only.</p>
+        </div>
+      </form>
+
+      <aside class="asum" aria-label="Summary">
+        <div class="asum-in">
+          <span class="tag tag-d">Monthly total</span>
+          <div class="asum-total" id="sumTotal" aria-live="polite">&#8377;0</div>
+          <ul class="asum-list" id="sumList"><li class="muted">No services selected yet</li></ul>
+          <div class="asum-meta"><div><small>Term</small><b>12 months</b></div><div><small>Your earnings kept</small><b>100%</b></div><div><small>Early exit fee</small><b>&#8377;999</b></div></div>
+        </div>
+      </aside>
+
+      <div class="adone" id="aDone" hidden role="status">
+        <span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
+        <h2 class="h2" id="aDoneT" style="font-size:44px">Agreement ready.</h2>
+        <p class="sub" id="aDoneP">Your PDF has been prepared.</p>
+        <div class="adone-b">
+          <button class="btn btn-lime" type="button" id="aAgain">Save the PDF again <span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></button>
+          <a class="btn btn-white" href="#top">Back to home <span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <p>Train like you mean it: friendly coaching, skill-building sessions and a community that feels like home.</p>
+      <div class="foot-cols">
+        <div><a href="#top">Home</a><a href="#about">About</a><a href="#programs">Programs</a><a href="#membership">Membership</a><a href="#gallery">Gallery</a></div>
+        <div><a href="#top">[Instagram]</a><a href="#top">[Strava club]</a><a href="#top">[YouTube]</a><a href="#top">[WhatsApp]</a></div>
+      </div>
+    </div>
+    <img class="foot-logo" src="assets/logo-full-primary.svg" alt="Ottam" width="577" height="158">
+    <p class="copy">&copy; 2026 Ottam Training Academy. All rights reserved. [YOUR CONTACT EMAIL] &nbsp; [YOUR PHONE NUMBER]</p>
+  </div>
+</footer>
+
+<!-- JOIN DIALOG -->
+<dialog id="join-dlg" aria-labelledby="jTitle">
+  <div class="modal">
+    <button class="round x" type="button" data-close aria-label="Close"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div id="jForm">
+      <span class="tag">Join the club</span>
+      <h2 class="h2" id="jTitle" style="font-size:36px">Start your first session</h2>
+      <p class="sub">A coach will call you to confirm your level and your first session.</p>
+      <form class="form" id="eForm" novalidate>
+        <div><label for="eName">Name</label><input id="eName" name="name" type="text" autocomplete="name"><p class="err" id="eNameErr" role="alert"></p></div>
+        <div><label for="eEmail">Email</label><input id="eEmail" name="email" type="email" autocomplete="email"><p class="err" id="eEmailErr" role="alert"></p></div>
+        <div class="row2">
+          <div><label for="ePlan">Program</label><select id="ePlan" name="plan"><option value="foundation">Foundation</option><option value="performance">Performance</option><option value="endurance">Endurance</option></select></div>
+          <div><label for="eBatch">Preferred batch</label><select id="eBatch" name="batch"><option>Morning</option><option>Evening</option><option>Weekend</option></select></div>
+        </div>
+        <button class="btn btn-lime" type="submit" style="align-self:flex-start">Send enquiry <span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg></span></button>
+      </form>
+    </div>
+    <div class="ok" id="jOk" hidden role="status">
+      <span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
+      <h2 class="h2" id="okTitle" style="font-size:34px">Thanks.</h2>
+      <p class="sub" id="okText">We have your enquiry.</p>
+      <button class="btn btn-dark" type="button" data-close>Close <span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></span></button>
+    </div>
+  </div>
+</dialog>
+
+<!-- LIGHTBOX -->
+<dialog id="lightbox" aria-label="Photo viewer">
+  <div class="lb">
+    <button class="round lb-close" type="button" data-close aria-label="Close viewer"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="lb-stage" id="lbStage"></div>
+    <div class="lb-bar">
+      <div><small id="lbCat"></small><b id="lbTitle"></b></div>
+      <div class="lb-nav">
+        <button class="round" type="button" id="lbPrev" aria-label="Previous photo"><svg class="ic" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+        <span class="lb-count" id="lbCount"></span>
+        <button class="round" type="button" id="lbNext" aria-label="Next photo"><svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/jspdf.umd.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/athlete.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>
