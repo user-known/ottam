@@ -46,6 +46,8 @@
     if (el) {
       if (first && h === '#top') window.scrollTo(0, 0);
       else el.scrollIntoView({ behavior: 'auto', block: 'start' });
+    } else {
+      window.location.replace('__ottam_not_found__');
     }
   }
   window.addEventListener('hashchange', function () { route(false); });
