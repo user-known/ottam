@@ -10,7 +10,7 @@
   var SEL = [
     '.hero .tag', '.hero h1', '.hero p', '.hero-ctas', '.avatars',
     '.sec-head', '.sec .h2', '.mission', '.bento3 > *', '.nums .num', '.track', '.step', '.why-col > *', '.why-row > *',
-    '.pt', '.plan', '.qa', '.faq-img', '.cta-card', '.g-hero > .wrap > *', '.g-item', '.acard', '.asum-in', '.a-submit'
+    '.pt', '.plan', '.qa', '.faq-img', '.cta-card', '.g-hero > .wrap > *', '.g-item', '.ap-hero-copy > *', '.ap-hero-phone', '.ap-tour .sec-head', '.ap-feat', '.ap-tour-phone', '.ap-card', '.ap-cta-in > *', '.acard', '.asum-in', '.a-submit'
   ].join(',');
   var io = new IntersectionObserver(function (es) {
     es.forEach(function (e) {

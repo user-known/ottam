@@ -24,18 +24,25 @@
     });
   });
 
-  /* router: #gallery view vs home sections */
-  var vHome = $('#view-home'), vGal = $('#view-gallery'), vAth = $('#view-athlete'), navG = $('#navGallery');
+  /* router: top-level pages vs home sections */
+  var PAGES = { gallery: 'navGallery', athlete: null, app: 'navApp', programs: 'navPrograms', membership: 'navMembership' };
+  var vHome = $('#view-home');
   function route(first) {
-    var h = location.hash || '#top';
-    var gal = h === '#gallery', ath = h === '#athlete';
-    vHome.hidden = gal || ath; vGal.hidden = !gal; vAth.hidden = !ath;
-    if (ath) { document.body.classList.remove('menu-open'); window.scrollTo(0, 0); if (window._athleteInit) window._athleteInit(); return; }
-    if (gal) navG.setAttribute('aria-current', 'page'); else navG.removeAttribute('aria-current');
+    var h = location.hash || '#top', key = h.slice(1), isPage = Object.prototype.hasOwnProperty.call(PAGES, key);
+    vHome.hidden = isPage;
+    Object.keys(PAGES).forEach(function (k) { var v = $('#view-' + k); if (v) v.hidden = k !== key; });
+    $$('.nav-links a').forEach(function (a) { a.removeAttribute('aria-current'); });
+    $$('.mobile-menu a').forEach(function (a) { a.removeAttribute('aria-current'); });
     document.body.classList.remove('menu-open');
     $('#menuBtn').setAttribute('aria-expanded', 'false');
-    if (gal) { window.scrollTo(0, 0); return; }
-    var el = $(h.length > 1 ? h : '#top');
+    if (isPage) {
+      $$('a[href="' + h + '"]', $('.site-header')).forEach(function (a) { a.setAttribute('aria-current', 'page'); });
+      window.scrollTo(0, 0);
+      if (key === 'athlete' && window._athleteInit) window._athleteInit();
+      return;
+    }
+    var el = null;
+    try { el = $(h.length > 1 ? h : '#top'); } catch (e) {}
     if (el) {
       if (first && h === '#top') window.scrollTo(0, 0);
       else el.scrollIntoView({ behavior: 'auto', block: 'start' });
