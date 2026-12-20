@@ -89,6 +89,7 @@ ul,ol{list-style:none}
 .hero h1{max-width:760px}
 .hero-sub{max-width:420px;margin-top:20px;font-size:15px;color:#e1e1dc}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+@media (max-width:640px){.hero{min-height:0;padding:400px 0 24px}.hero-intro{margin-bottom:16px}#about{padding-top:150px}}
 
 /* mission */
 .mission{text-align:center;max-width:900px;margin:0 auto;font:500 clamp(28px,4.1vw,56px)/1.16 var(--sans);letter-spacing:-.03em;word-spacing:.04em;text-wrap:balance}
